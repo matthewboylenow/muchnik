@@ -51,7 +51,19 @@ export default function TaxLawPage() {
           <div className="max-w-4xl mx-auto">
             <div className="prose prose-lg max-w-none">
               <p className="text-xl text-charcoal leading-relaxed mb-6">
-                In consultation with your accountant, reduce or eliminate estate and capital gains taxes.
+                Effective tax planning is essential to protecting and growing your wealth. Our Tax Law practice advises individuals, families, business owners, and fiduciaries on strategies to reduce tax liability and avoid costly surprises. We integrate tax analysis into estate planning, business succession, real estate transactions, and charitable giving.
+              </p>
+
+              <p className="text-lg text-charcoal leading-relaxed mb-6">
+                We counsel clients on income, gift, and estate tax considerations and help structure transactions and entities to optimize tax outcomes. Our attorneys prepare and review estate or inheritance tax-related filings and work to prevent issues before they arise.
+              </p>
+
+              <p className="text-lg text-charcoal leading-relaxed mb-6">
+                Our focus is on clear guidance, practical strategies, and proactive planning so that taxes become a managed element of your financial life, not an unpleasant surprise.
+              </p>
+
+              <p className="text-xl font-semibold text-navy">
+                Contact us to discuss tax planning strategies that work in coordination with your accountant.
               </p>
             </div>
 
