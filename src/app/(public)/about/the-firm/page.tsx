@@ -23,7 +23,6 @@ export const metadata: Metadata = {
 export default function TheFirmPage() {
   return (
     <div>
-      {/* Hero Section */}
       <section className="relative bg-navy text-white overflow-hidden">
         <div className="absolute inset-0 opacity-20">
           <Image
@@ -46,7 +45,6 @@ export default function TheFirmPage() {
         </div>
       </section>
 
-      {/* Firm Overview */}
       <section className="section-padding bg-cream">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
@@ -70,7 +68,6 @@ export default function TheFirmPage() {
         </div>
       </section>
 
-      {/* Predecessor Firms / Our History */}
       <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
@@ -94,7 +91,6 @@ export default function TheFirmPage() {
         </div>
       </section>
 
-      {/* Values Section */}
       <section className="section-padding bg-cream-dark">
         <div className="container-custom">
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-navy mb-12 text-center">

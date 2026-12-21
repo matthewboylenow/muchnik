@@ -7,7 +7,6 @@ import { Card, CardTitle, CardContent } from '@/components/ui/Card';
 export const dynamic = 'force-dynamic';
 
 export default async function AdminDashboard() {
-  // Get counts
   const [postsCount] = await db.select({ count: count() }).from(posts);
   const [publishedPostsCount] = await db
     .select({ count: count() })
@@ -123,7 +122,6 @@ export default async function AdminDashboard() {
         </Card>
       </div>
 
-      {/* Recent Submissions */}
       <Card>
         <CardTitle className="mb-4">Recent Contact Submissions</CardTitle>
         <CardContent>

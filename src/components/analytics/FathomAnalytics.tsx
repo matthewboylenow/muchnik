@@ -18,7 +18,6 @@ function FathomScript() {
   const siteId = process.env.NEXT_PUBLIC_FATHOM_SITE_ID;
 
   useEffect(() => {
-    // Load Fathom script
     if (siteId && typeof window !== 'undefined') {
       const script = document.createElement('script');
       script.src = 'https://cdn.usefathom.com/script.js';
@@ -29,7 +28,6 @@ function FathomScript() {
   }, [siteId]);
 
   useEffect(() => {
-    // Track page views
     if (typeof window !== 'undefined' && window.fathom) {
       window.fathom.trackPageview();
     }

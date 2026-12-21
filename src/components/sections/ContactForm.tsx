@@ -61,7 +61,6 @@ export function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-6">
-      {/* Honeypot field - hidden from real users, bots will fill it */}
       <div className="absolute opacity-0 -z-10" aria-hidden="true">
         <label htmlFor="website">Website</label>
         <input

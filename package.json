@@ -1,7 +1,7 @@
 {
   "name": "muchnik",
   "version": "1.0.0",
-  "description": "Complete website redesign for Muchnik Elder Law P.C., a multi-location elder law firm with offices in Manhattan (NYC), Staten Island (NY), and Randolph (NJ). The site must be SEO-optimized, fully responsive, WCAG accessible, and include a custom admin panel for blog and video content management.",
+  "description": "Website and content admin for Muchnik Elder Law P.C.",
   "scripts": {
     "dev": "next dev",
     "prebuild": "node scripts/publish-posts.mjs || true",

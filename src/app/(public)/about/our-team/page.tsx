@@ -24,7 +24,6 @@ export const metadata: Metadata = {
 export default function OurTeamPage() {
   return (
     <div>
-      {/* Hero Section */}
       <section className="relative bg-navy text-white overflow-hidden">
         <div className="absolute inset-0 opacity-20">
           <Image
@@ -46,7 +45,6 @@ export default function OurTeamPage() {
         </div>
       </section>
 
-      {/* Team Section */}
       <section className="section-padding bg-cream">
         <div className="container-custom">
           <div className="space-y-12">

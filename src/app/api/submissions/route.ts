@@ -4,10 +4,8 @@ import { submissions } from '@/lib/db/schema';
 import { getSession } from '@/lib/auth';
 import { desc, eq } from 'drizzle-orm';
 
-// GET /api/submissions - List all submissions
 export async function GET() {
   try {
-    // Check auth
     const session = await getSession();
     if (!session) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
@@ -28,10 +26,8 @@ export async function GET() {
   }
 }
 
-// PATCH /api/submissions - Mark submission as read
 export async function PATCH(request: Request) {
   try {
-    // Check auth
     const session = await getSession();
     if (!session) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });

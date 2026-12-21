@@ -5,7 +5,6 @@ import { getSession } from '@/lib/auth';
 import { desc, eq } from 'drizzle-orm';
 import slugify from 'slugify';
 
-// GET /api/posts - List all posts (with optional published filter for public view)
 export async function GET(request: Request) {
   try {
     const { searchParams } = new URL(request.url);
@@ -36,10 +35,8 @@ export async function GET(request: Request) {
   }
 }
 
-// POST /api/posts - Create new post
 export async function POST(request: Request) {
   try {
-    // Check auth
     const session = await getSession();
     if (!session) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
@@ -56,14 +53,12 @@ export async function POST(request: Request) {
       published,
     } = body;
 
-    // Generate slug from title
     const slug = slugify(title, {
       lower: true,
       strict: true,
       remove: /[*+~.()'"!:@]/g,
     });
 
-    // Create post
     const [newPost] = await db
       .insert(posts)
       .values({

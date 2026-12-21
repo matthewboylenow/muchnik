@@ -5,7 +5,6 @@ import { getSession } from '@/lib/auth';
 import { eq } from 'drizzle-orm';
 import slugify from 'slugify';
 
-// GET /api/posts/[id] - Get single post
 export async function GET(
   request: Request,
   { params }: { params: Promise<{ id: string }> }
@@ -32,7 +31,6 @@ export async function GET(
   }
 }
 
-// PUT /api/posts/[id] - Update post
 export async function PUT(
   request: Request,
   { params }: { params: Promise<{ id: string }> }
@@ -40,7 +38,6 @@ export async function PUT(
   try {
     const { id } = await params;
 
-    // Check auth
     const session = await getSession();
     if (!session) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
@@ -57,7 +54,6 @@ export async function PUT(
       published,
     } = body;
 
-    // Check if post exists
     const [existingPost] = await db
       .select()
       .from(posts)
@@ -68,7 +64,6 @@ export async function PUT(
       return NextResponse.json({ error: 'Post not found' }, { status: 404 });
     }
 
-    // Generate new slug if title changed
     const slug =
       title !== existingPost.title
         ? slugify(title, {
@@ -78,7 +73,6 @@ export async function PUT(
           })
         : existingPost.slug;
 
-    // Update post
     const [updatedPost] = await db
       .update(posts)
       .set({
@@ -109,7 +103,6 @@ export async function PUT(
   }
 }
 
-// DELETE /api/posts/[id] - Delete post
 export async function DELETE(
   request: Request,
   { params }: { params: Promise<{ id: string }> }
@@ -117,7 +110,6 @@ export async function DELETE(
   try {
     const { id } = await params;
 
-    // Check auth
     const session = await getSession();
     if (!session) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });

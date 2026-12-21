@@ -6,10 +6,8 @@ import { MobileMenu } from './MobileMenu';
 export function Header() {
   return (
     <header className="bg-white shadow-md relative z-10">
-      {/* Top Bar */}
       <div className="bg-navy text-white text-sm md:text-base py-3">
         <div className="container-custom flex flex-wrap justify-between items-center gap-x-4 gap-y-2">
-          {/* Call Us */}
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <span className="flex items-center gap-1.5 font-medium">
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -43,7 +41,6 @@ export function Header() {
         </div>
       </div>
 
-      {/* Main Header */}
       <div className="container-custom py-4">
         <div className="flex justify-between items-center">
           <Link href="/" className="flex items-center">

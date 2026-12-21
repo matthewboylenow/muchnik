@@ -7,7 +7,6 @@ import { practiceAreas } from '@/data/practiceAreas';
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.muchnikelderlaw.com';
 
-  // Static pages
   const staticPages: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
@@ -53,7 +52,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
   ];
 
-  // Practice area pages
   const practiceAreaPages: MetadataRoute.Sitemap = practiceAreas.map(
     (area) => ({
       url: `${baseUrl}/practice-areas/${area.id}`,
@@ -63,7 +61,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     })
   );
 
-  // Blog posts
   let blogPages: MetadataRoute.Sitemap = [];
   try {
     const publishedPosts = await db

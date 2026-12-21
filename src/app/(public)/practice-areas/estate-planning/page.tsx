@@ -23,7 +23,6 @@ export const metadata: Metadata = {
 export default function EstatePlanningPage() {
   return (
     <div>
-      {/* Hero Section */}
       <section className="relative bg-navy text-white overflow-hidden">
         <div className="absolute inset-0">
           <Image
@@ -55,7 +54,6 @@ export default function EstatePlanningPage() {
         </div>
       </section>
 
-      {/* Content Section */}
       <section className="section-padding bg-cream">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
@@ -77,7 +75,6 @@ export default function EstatePlanningPage() {
               </p>
             </div>
 
-            {/* Services Box */}
             <div className="mt-12 bg-gradient-to-br from-navy to-navy-light text-white rounded-xl p-8 md:p-12">
               <h2 className="font-heading text-2xl md:text-3xl font-bold mb-6">
                 Our Estate Planning Services Include:
@@ -122,7 +119,6 @@ export default function EstatePlanningPage() {
               </ul>
             </div>
 
-            {/* CTA Box */}
             <div className="mt-12 bg-white rounded-xl p-8 md:p-12 shadow-lg border-t-4 border-gold">
               <h2 className="font-heading text-2xl md:text-3xl font-bold text-navy mb-4">
                 Start Planning Your Estate Today
@@ -140,7 +136,6 @@ export default function EstatePlanningPage() {
         </div>
       </section>
 
-      {/* Related Practice Areas */}
       <section className="section-padding bg-white">
         <div className="container-custom">
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-navy text-center mb-12">

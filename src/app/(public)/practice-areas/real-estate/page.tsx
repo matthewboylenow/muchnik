@@ -23,7 +23,6 @@ export const metadata: Metadata = {
 export default function RealEstatePage() {
   return (
     <div>
-      {/* Hero Section */}
       <section className="relative bg-navy text-white overflow-hidden">
         <div className="absolute inset-0">
           <Image
@@ -55,7 +54,6 @@ export default function RealEstatePage() {
         </div>
       </section>
 
-      {/* Content Section */}
       <section className="section-padding bg-cream">
         <div className="container-custom">
           <div className="max-w-4xl mx-auto">
@@ -73,7 +71,6 @@ export default function RealEstatePage() {
               </p>
             </div>
 
-            {/* CTA Box */}
             <div className="mt-12 bg-white rounded-xl p-8 md:p-12 shadow-lg border-t-4 border-gold">
               <h2 className="font-heading text-2xl md:text-3xl font-bold text-navy mb-4">
                 Need Real Estate Legal Support?
@@ -91,7 +88,6 @@ export default function RealEstatePage() {
         </div>
       </section>
 
-      {/* Related Practice Areas */}
       <section className="section-padding bg-white">
         <div className="container-custom">
           <h2 className="font-heading text-3xl md:text-4xl font-bold text-navy text-center mb-12">

@@ -104,7 +104,6 @@ export default function NewPostPage() {
       )}
 
       <form className="space-y-6">
-        {/* Title */}
         <div>
           <Input
             label="Post Title *"
@@ -117,7 +116,6 @@ export default function NewPostPage() {
           />
         </div>
 
-        {/* Excerpt */}
         <div>
           <Textarea
             label="Excerpt (optional)"
@@ -130,7 +128,6 @@ export default function NewPostPage() {
           />
         </div>
 
-        {/* Featured Image */}
         <div>
           <label className="block text-sm font-medium text-charcoal mb-2">
             Featured Image (optional)
@@ -182,7 +179,6 @@ export default function NewPostPage() {
           )}
         </div>
 
-        {/* Unsplash Picker Modal */}
         <UnsplashPicker
           isOpen={showUnsplashPicker}
           onClose={() => setShowUnsplashPicker(false)}
@@ -191,7 +187,6 @@ export default function NewPostPage() {
           }}
         />
 
-        {/* Content */}
         <div>
           <label className="block text-sm font-medium text-charcoal mb-2">
             Content *
@@ -203,7 +198,6 @@ export default function NewPostPage() {
           />
         </div>
 
-        {/* SEO Fields */}
         <div className="border-t border-gray-200 pt-6">
           <h3 className="font-heading font-semibold text-navy mb-4">
             SEO Settings
@@ -229,7 +223,6 @@ export default function NewPostPage() {
           </div>
         </div>
 
-        {/* Actions */}
         <div className="flex items-center gap-4 pt-6 border-t border-gray-200">
           <Button
             type="button"

@@ -123,7 +123,6 @@ export default function SubmissionsPage() {
         </div>
       )}
 
-      {/* Filter Tabs */}
       <div className="flex gap-2 mb-6">
         <button
           onClick={() => setFilter('all')}
@@ -163,7 +162,6 @@ export default function SubmissionsPage() {
         </div>
       ) : (
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-          {/* Submissions List */}
           <div className="space-y-3">
             {filteredSubmissions.map((submission) => (
               <div
@@ -195,7 +193,6 @@ export default function SubmissionsPage() {
             ))}
           </div>
 
-          {/* Submission Detail */}
           {selectedSubmission ? (
             <div className="bg-white rounded-lg border border-gray-200 p-6 sticky top-6">
               <div className="flex items-start justify-between mb-4">

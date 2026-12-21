@@ -114,7 +114,6 @@ export default function WordPressImportPage() {
     <div>
       <h1 className="font-heading text-3xl font-bold text-navy mb-8">WordPress Import</h1>
 
-      {/* File Upload */}
       <div className="bg-white rounded-lg shadow-md p-6 mb-6">
         <h2 className="font-heading text-xl font-bold text-navy mb-4">Upload WXR Export File</h2>
         <p className="text-warm-gray mb-4">
@@ -136,7 +135,6 @@ export default function WordPressImportPage() {
         </div>
       )}
 
-      {/* Results */}
       {results && (
         <div className="bg-green-50 border border-green-200 rounded-lg p-6 mb-6">
           <h3 className="font-heading text-lg font-bold text-green-800 mb-2">Import Complete</h3>
@@ -158,7 +156,6 @@ export default function WordPressImportPage() {
         </div>
       )}
 
-      {/* Posts Preview */}
       {posts.length > 0 && (
         <div className="bg-white rounded-lg shadow-md p-6">
           <div className="flex items-center justify-between mb-4">
@@ -175,7 +172,6 @@ export default function WordPressImportPage() {
             </div>
           </div>
 
-          {/* Duplicate handling */}
           <div className="mb-4 flex items-center gap-4">
             <span className="text-sm font-medium text-charcoal">Duplicate handling:</span>
             <label className="flex items-center gap-1 text-sm">
@@ -198,7 +194,6 @@ export default function WordPressImportPage() {
             </label>
           </div>
 
-          {/* Table */}
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
@@ -250,7 +245,6 @@ export default function WordPressImportPage() {
             </table>
           </div>
 
-          {/* Import Button */}
           <div className="mt-6">
             <button
               onClick={handleImport}

@@ -101,7 +101,6 @@ export function UnsplashPicker({ isOpen, onClose, onSelect }: UnsplashPickerProp
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black bg-opacity-50 p-4">
       <div className="bg-white rounded-lg shadow-xl w-full max-w-5xl max-h-[90vh] overflow-hidden flex flex-col">
-        {/* Header */}
         <div className="border-b border-gray-200 p-4 flex items-center justify-between">
           <h2 className="text-xl font-heading font-bold text-navy">
             Search Unsplash
@@ -117,7 +116,6 @@ export function UnsplashPicker({ isOpen, onClose, onSelect }: UnsplashPickerProp
           </button>
         </div>
 
-        {/* Search Form */}
         <div className="p-4 border-b border-gray-200">
           <form onSubmit={handleSearch} className="flex gap-2">
             <Input
@@ -132,14 +130,12 @@ export function UnsplashPicker({ isOpen, onClose, onSelect }: UnsplashPickerProp
           </form>
         </div>
 
-        {/* Error Message */}
         {error && (
           <div className="mx-4 mt-4 bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded">
             {error}
           </div>
         )}
 
-        {/* Photos Grid */}
         <div className="flex-1 overflow-y-auto p-4">
           {photos.length === 0 && !loading && query && (
             <div className="text-center text-warm-gray py-8">
@@ -174,7 +170,6 @@ export function UnsplashPicker({ isOpen, onClose, onSelect }: UnsplashPickerProp
             ))}
           </div>
 
-          {/* Load More */}
           {hasMore && photos.length > 0 && (
             <div className="text-center mt-6">
               <Button
@@ -188,7 +183,6 @@ export function UnsplashPicker({ isOpen, onClose, onSelect }: UnsplashPickerProp
             </div>
           )}
 
-          {/* Loading Indicator */}
           {loading && photos.length === 0 && (
             <div className="text-center text-warm-gray py-8">
               Loading images...
@@ -196,7 +190,6 @@ export function UnsplashPicker({ isOpen, onClose, onSelect }: UnsplashPickerProp
           )}
         </div>
 
-        {/* Footer */}
         <div className="border-t border-gray-200 p-4 text-xs text-warm-gray">
           Images provided by{' '}
           <a

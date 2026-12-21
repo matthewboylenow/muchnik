@@ -86,7 +86,6 @@ export default async function BlogPostPage({ params }: Props) {
         ]}
       />
 
-      {/* Hero Section */}
       <section className="bg-navy text-white py-16">
         <div className="container-custom max-w-4xl">
           <Link
@@ -102,7 +101,6 @@ export default async function BlogPostPage({ params }: Props) {
         </div>
       </section>
 
-      {/* Featured Image */}
       {post.featuredImage && (
         <section className="py-8 bg-cream">
           <div className="container-custom max-w-4xl">
@@ -118,7 +116,6 @@ export default async function BlogPostPage({ params }: Props) {
         </section>
       )}
 
-      {/* Content */}
       <section className="section-padding bg-cream">
         <div className="container-custom max-w-4xl">
           <div
@@ -126,7 +123,6 @@ export default async function BlogPostPage({ params }: Props) {
             dangerouslySetInnerHTML={{ __html: sanitize(post.content) }}
           />
 
-          {/* CTA */}
           <div className="mt-12 p-8 bg-white rounded-lg shadow-md text-center">
             <h2 className="font-heading text-2xl font-bold text-navy mb-4">
               Need Legal Assistance?

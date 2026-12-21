@@ -39,7 +39,6 @@ export default async function VideosPage() {
 
   return (
     <div>
-      {/* Hero Section */}
       <section className="relative bg-navy text-white overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute inset-0 bg-gradient-to-br from-gold/20 to-transparent"></div>
@@ -57,7 +56,6 @@ export default async function VideosPage() {
         </div>
       </section>
 
-      {/* Videos */}
       <section className="section-padding bg-cream">
         <div className="container-custom">
           {publishedVideos.length === 0 ? (
@@ -70,7 +68,6 @@ export default async function VideosPage() {
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
               {publishedVideos.map((video) => (
                 <Card key={video.id}>
-                  {/* Video Thumbnail/Player */}
                   <div className="relative aspect-video -mx-6 -mt-6 mb-4 bg-gray-900 rounded-t-lg overflow-hidden">
                     {video.bunnyVideoId.startsWith('http') ? (
                       <iframe

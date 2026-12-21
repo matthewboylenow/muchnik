@@ -1,6 +1,5 @@
 import { pgTable, text, timestamp, uuid, boolean, serial, integer } from 'drizzle-orm/pg-core';
 
-// Admin Users
 export const users = pgTable('users', {
   id: uuid('id').primaryKey().defaultRandom(),
   email: text('email').notNull().unique(),
@@ -10,7 +9,6 @@ export const users = pgTable('users', {
   updatedAt: timestamp('updated_at').defaultNow().notNull(),
 });
 
-// Blog Posts
 export const posts = pgTable('posts', {
   id: uuid('id').primaryKey().defaultRandom(),
   title: text('title').notNull(),
@@ -27,7 +25,6 @@ export const posts = pgTable('posts', {
   publishedAt: timestamp('published_at'),
 });
 
-// Videos
 export const videos = pgTable('videos', {
   id: uuid('id').primaryKey().defaultRandom(),
   title: text('title').notNull(),
@@ -40,7 +37,6 @@ export const videos = pgTable('videos', {
   updatedAt: timestamp('updated_at').defaultNow().notNull(),
 });
 
-// Testimonials / Reviews
 export const testimonials = pgTable('testimonials', {
   id: uuid('id').primaryKey().defaultRandom(),
   name: text('name').notNull(),
@@ -54,7 +50,6 @@ export const testimonials = pgTable('testimonials', {
   updatedAt: timestamp('updated_at').defaultNow().notNull(),
 });
 
-// Email Logs
 export const emailLogs = pgTable('email_logs', {
   id: uuid('id').primaryKey().defaultRandom(),
   toAddress: text('to_address').notNull(),
@@ -66,7 +61,6 @@ export const emailLogs = pgTable('email_logs', {
   createdAt: timestamp('created_at').defaultNow().notNull(),
 });
 
-// Contact Form Submissions
 export const submissions = pgTable('submissions', {
   id: uuid('id').primaryKey().defaultRandom(),
   firstName: text('first_name').notNull(),

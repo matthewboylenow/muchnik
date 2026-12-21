@@ -25,7 +25,6 @@ export const metadata: Metadata = {
 export default function PracticeAreasPage() {
   return (
     <div>
-      {/* Hero Section */}
       <section className="relative bg-navy text-white overflow-hidden">
         <div className="absolute inset-0 opacity-20">
           <Image
@@ -49,7 +48,6 @@ export default function PracticeAreasPage() {
         </div>
       </section>
 
-      {/* Practice Areas Grid */}
       <section className="section-padding bg-cream">
         <div className="container-custom">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -89,7 +87,6 @@ export default function PracticeAreasPage() {
         </div>
       </section>
 
-      {/* CTA Section */}
       <section className="section-padding bg-navy text-white">
         <div className="container-custom text-center">
           <h2 className="font-heading text-3xl md:text-4xl lg:text-5xl font-bold mb-6">

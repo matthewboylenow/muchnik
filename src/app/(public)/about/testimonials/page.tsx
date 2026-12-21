@@ -55,7 +55,6 @@ export default async function TestimonialsPage() {
 
   return (
     <div>
-      {/* Hero Section */}
       <section className="relative bg-navy text-white overflow-hidden">
         <div className="absolute inset-0 opacity-20">
           <Image
@@ -77,7 +76,6 @@ export default async function TestimonialsPage() {
         </div>
       </section>
 
-      {/* Testimonials Section */}
       <section className="section-padding bg-cream">
         <div className="container-custom">
           {allTestimonials.length > 0 ? (
