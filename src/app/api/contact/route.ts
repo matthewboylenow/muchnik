@@ -41,7 +41,6 @@ export async function POST(request: Request) {
       return NextResponse.json({ success: true, id: 0 });
     }
 
-    // Validate required fields
     if (!firstName || !lastName || !email) {
       return NextResponse.json(
         { error: 'Missing required fields' },
@@ -49,7 +48,6 @@ export async function POST(request: Request) {
       );
     }
 
-    // Validate field lengths
     if (typeof firstName !== 'string' || firstName.length > 100) {
       return NextResponse.json({ error: 'First name must be under 100 characters' }, { status: 400 });
     }
@@ -69,13 +67,11 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: 'How did you hear about us must be under 200 characters' }, { status: 400 });
     }
 
-    // Validate email format
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailRegex.test(email)) {
       return NextResponse.json({ error: 'Invalid email format' }, { status: 400 });
     }
 
-    // Save to database
     const [submission] = await db
       .insert(submissions)
       .values({
@@ -88,7 +84,6 @@ export async function POST(request: Request) {
       })
       .returning();
 
-    // Send email notifications with escaped HTML
     try {
       await sendContactNotification({
         firstName: escapeHtml(firstName),

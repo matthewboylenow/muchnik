@@ -4,7 +4,6 @@ import { videos } from '@/lib/db/schema';
 import { getSession } from '@/lib/auth';
 import { eq } from 'drizzle-orm';
 
-// GET /api/videos/[id] - Get single video
 export async function GET(
   request: Request,
   { params }: { params: Promise<{ id: string }> }
@@ -31,7 +30,6 @@ export async function GET(
   }
 }
 
-// PUT /api/videos/[id] - Update video
 export async function PUT(
   request: Request,
   { params }: { params: Promise<{ id: string }> }
@@ -39,7 +37,6 @@ export async function PUT(
   try {
     const { id } = await params;
 
-    // Check auth
     const session = await getSession();
     if (!session) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
@@ -48,7 +45,6 @@ export async function PUT(
     const body = await request.json();
     const { title, description, bunnyVideoId, thumbnailUrl, published } = body;
 
-    // Check if video exists
     const [existingVideo] = await db
       .select()
       .from(videos)
@@ -59,7 +55,6 @@ export async function PUT(
       return NextResponse.json({ error: 'Video not found' }, { status: 404 });
     }
 
-    // Update video
     const [updatedVideo] = await db
       .update(videos)
       .set({
@@ -83,7 +78,6 @@ export async function PUT(
   }
 }
 
-// DELETE /api/videos/[id] - Delete video
 export async function DELETE(
   request: Request,
   { params }: { params: Promise<{ id: string }> }
@@ -91,7 +85,6 @@ export async function DELETE(
   try {
     const { id } = await params;
 
-    // Check auth
     const session = await getSession();
     if (!session) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });

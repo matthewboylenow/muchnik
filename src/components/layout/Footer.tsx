@@ -9,7 +9,6 @@ export function Footer() {
     <footer className="bg-navy-dark text-white">
       <div className="container-custom py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {/* Firm Info */}
           <div>
             <h3 className="font-heading text-lg font-bold text-gold mb-4">
               {firmInfo.name}
@@ -47,7 +46,6 @@ export function Footer() {
                 </a>
               </p>
             </div>
-            {/* Social Media Icons */}
             <div className="flex gap-4 mt-4">
               <a
                 href="https://www.facebook.com/MuchnikElderLaw/"
@@ -96,7 +94,6 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Quick Links */}
           <div>
             <h3 className="font-heading text-lg font-bold text-gold mb-4">Quick Links</h3>
             <ul className="space-y-2">
@@ -113,7 +110,6 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Locations */}
           <div>
             <h3 className="font-heading text-lg font-bold text-gold mb-4">Our Locations</h3>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -139,7 +135,6 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-navy-light text-center text-sm text-gray-400">
           <p>
             © {currentYear} {firmInfo.name}. All rights reserved.

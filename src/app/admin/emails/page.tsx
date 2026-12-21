@@ -80,7 +80,6 @@ export default function EmailLogsPage() {
         </div>
       )}
 
-      {/* Filter Tabs */}
       <div className="flex gap-2 mb-6">
         <button
           onClick={() => setFilter('all')}

@@ -47,14 +47,12 @@ export function Map({
   height = '400px',
   className = ''
 }: MapProps) {
-  // Calculate center if not provided (average of all locations)
   const mapCenter: [number, number] = center || [
     locations.reduce((sum, loc) => sum + loc.coordinates.lat, 0) / locations.length,
     locations.reduce((sum, loc) => sum + loc.coordinates.lng, 0) / locations.length,
   ];
 
   useEffect(() => {
-    // Ensure Leaflet icons work properly
     delete (L.Icon.Default.prototype as any)._getIconUrl;
     L.Icon.Default.mergeOptions({
       iconRetinaUrl: '/images/marker-icon-2x.png',

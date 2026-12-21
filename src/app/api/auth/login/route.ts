@@ -39,7 +39,6 @@ export async function POST(request: Request) {
 
     const normalizedEmail = email.trim().toLowerCase();
 
-    // Find user
     const [user] = await db
       .select()
       .from(users)
@@ -58,7 +57,6 @@ export async function POST(request: Request) {
       );
     }
 
-    // Create session
     await createSession(user.id, user.email);
 
     return NextResponse.json({ success: true });

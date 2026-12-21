@@ -4,7 +4,6 @@ import { emailLogs } from '@/lib/db/schema';
 import { getSession } from '@/lib/auth';
 import { desc, eq } from 'drizzle-orm';
 
-// GET /api/emails - List all email logs
 export async function GET(request: NextRequest) {
   try {
     const session = await getSession();

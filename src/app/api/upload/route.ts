@@ -44,7 +44,6 @@ function sanitizeFilename(original: string): string {
 
 export async function POST(request: Request) {
   try {
-    // Check auth
     const session = await getSession();
     if (!session) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
@@ -76,7 +75,6 @@ export async function POST(request: Request) {
       );
     }
 
-    // Validate file type
     const allowedTypes = ['image/jpeg', 'image/jpg', 'image/png', 'image/webp', 'image/gif'];
     if (!allowedTypes.includes(file.type)) {
       return NextResponse.json(
@@ -85,7 +83,6 @@ export async function POST(request: Request) {
       );
     }
 
-    // Validate file size (max 5MB)
     const maxSize = 5 * 1024 * 1024;
     if (file.size > maxSize) {
       return NextResponse.json(
@@ -94,7 +91,6 @@ export async function POST(request: Request) {
       );
     }
 
-    // Validate magic bytes
     const buffer = await file.arrayBuffer();
     if (!validateMagicBytes(buffer, file.type)) {
       return NextResponse.json(
@@ -103,10 +99,8 @@ export async function POST(request: Request) {
       );
     }
 
-    // Sanitize filename
     const safeName = sanitizeFilename(file.name);
 
-    // Upload to Vercel Blob
     const blob = await put(safeName, new Blob([buffer], { type: file.type }), {
       access: 'public',
     });

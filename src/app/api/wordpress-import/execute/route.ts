@@ -38,7 +38,6 @@ export async function POST(request: Request) {
 
     for (const post of selectedPosts) {
       try {
-        // Check for existing post by slug
         const [existing] = await db
           .select({ id: posts.id })
           .from(posts)
@@ -49,7 +48,6 @@ export async function POST(request: Request) {
           continue;
         }
 
-        // Download and upload featured image if present
         let featuredImageBlobUrl = '';
         if (post.featuredImageUrl) {
           try {

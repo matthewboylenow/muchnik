@@ -24,7 +24,6 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <div>
-      {/* Hero Section */}
       <section className="bg-navy text-white py-16">
         <div className="container-custom">
           <h1 className="font-heading text-4xl md:text-5xl font-bold mb-4">Contact Us</h1>
@@ -35,11 +34,9 @@ export default function ContactPage() {
         </div>
       </section>
 
-      {/* Contact Form & Info Section */}
       <section className="section-padding bg-cream">
         <div className="container-custom">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            {/* Contact Form */}
             <div>
               <h2 className="font-heading text-3xl font-bold text-navy mb-6">
                 Send Us a Message
@@ -47,14 +44,12 @@ export default function ContactPage() {
               <ContactForm />
             </div>
 
-            {/* Contact Info */}
             <div>
               <h2 className="font-heading text-3xl font-bold text-navy mb-6">Our Locations</h2>
 
               <div className="space-y-8">
                 {locations.map((location) => (
                   <div key={location.id} className="bg-white rounded-xl overflow-hidden shadow-lg">
-                    {/* Map Embed */}
                     <div className="h-64 w-full">
                       <ClientMap
                         locations={[location]}
@@ -63,7 +58,6 @@ export default function ContactPage() {
                       />
                     </div>
 
-                    {/* Location Details */}
                     <div className="p-6">
                       <h3 className="font-heading text-xl font-bold text-navy mb-3">
                         {location.name}

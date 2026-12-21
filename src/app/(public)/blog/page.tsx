@@ -41,7 +41,6 @@ export default async function BlogPage() {
 
   return (
     <div>
-      {/* Hero Section */}
       <section className="relative bg-navy text-white overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute inset-0 bg-gradient-to-br from-gold/20 to-transparent"></div>
@@ -59,7 +58,6 @@ export default async function BlogPage() {
         </div>
       </section>
 
-      {/* Blog Posts */}
       <section className="section-padding bg-cream">
         <div className="container-custom">
           {publishedPosts.length === 0 ? (

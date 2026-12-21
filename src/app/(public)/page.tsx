@@ -32,10 +32,7 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <div>
-      {/* Hero Section */}
       <HomeHero />
-
-      {/* Practice Areas Preview */}
       <section className="section-padding bg-cream">
         <div className="container-custom">
           <FadeIn>
@@ -51,7 +48,6 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {practiceAreas.slice(0, 6).map((area, index) => {
-              // Define icons for each practice area
               const getIcon = (id: string) => {
                 switch (id) {
                   case 'elder-law':
@@ -146,7 +142,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Veterans Discount Section */}
       <section className="section-padding bg-white">
         <div className="container-custom">
           <div className="relative bg-gradient-to-br from-burgundy to-burgundy/90 text-white rounded-2xl p-8 md:p-12 lg:p-16 text-center overflow-hidden shadow-2xl">
@@ -181,7 +176,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Why Choose Us */}
       <section className="section-padding bg-cream-dark">
         <div className="container-custom">
           <FadeIn>
@@ -255,7 +249,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Locations Map Section */}
       <section className="bg-white">
         <div className="w-full">
           <div className="text-center py-12 bg-cream">
@@ -274,7 +267,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* CTA Section */}
       <section className="section-padding bg-navy text-white">
         <div className="container-custom text-center">
           <h2 className="font-heading text-3xl md:text-4xl font-bold mb-4">

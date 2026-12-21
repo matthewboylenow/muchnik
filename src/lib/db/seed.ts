@@ -20,10 +20,9 @@ async function seed() {
       name: 'Matthew',
     }).onConflictDoNothing();
 
-    console.log('✅ Super admin seeded successfully');
-    console.log(`   Email: ${email}`);
+    console.log(`Super admin seeded: ${email}`);
   } catch (error) {
-    console.error('❌ Error seeding super admin:', error);
+    console.error('Error seeding super admin:', error);
     process.exit(1);
   }
 }

@@ -192,7 +192,6 @@ export default function EditPostPage({ params }: { params: Promise<{ id: string 
       )}
 
       <form className="space-y-6">
-        {/* Title */}
         <div>
           <Input
             label="Post Title *"
@@ -205,7 +204,6 @@ export default function EditPostPage({ params }: { params: Promise<{ id: string 
           />
         </div>
 
-        {/* Excerpt */}
         <div>
           <Textarea
             label="Excerpt (optional)"
@@ -218,7 +216,6 @@ export default function EditPostPage({ params }: { params: Promise<{ id: string 
           />
         </div>
 
-        {/* Featured Image */}
         <div>
           <label className="block text-sm font-medium text-charcoal mb-2">
             Featured Image (optional)
@@ -270,7 +267,6 @@ export default function EditPostPage({ params }: { params: Promise<{ id: string 
           )}
         </div>
 
-        {/* Unsplash Picker Modal */}
         <UnsplashPicker
           isOpen={showUnsplashPicker}
           onClose={() => setShowUnsplashPicker(false)}
@@ -279,7 +275,6 @@ export default function EditPostPage({ params }: { params: Promise<{ id: string 
           }}
         />
 
-        {/* Content */}
         <div>
           <label className="block text-sm font-medium text-charcoal mb-2">
             Content *
@@ -291,7 +286,6 @@ export default function EditPostPage({ params }: { params: Promise<{ id: string 
           />
         </div>
 
-        {/* SEO Fields */}
         <div className="border-t border-gray-200 pt-6">
           <h3 className="font-heading font-semibold text-navy mb-4">
             SEO Settings
@@ -317,7 +311,6 @@ export default function EditPostPage({ params }: { params: Promise<{ id: string 
           </div>
         </div>
 
-        {/* Actions */}
         <div className="flex items-center gap-4 pt-6 border-t border-gray-200">
           <Button
             type="button"

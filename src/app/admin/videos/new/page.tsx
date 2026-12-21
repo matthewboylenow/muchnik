@@ -101,7 +101,6 @@ export default function NewVideoPage() {
       )}
 
       <form className="space-y-6">
-        {/* Title */}
         <div>
           <Input
             label="Video Title *"
@@ -114,7 +113,6 @@ export default function NewVideoPage() {
           />
         </div>
 
-        {/* Description */}
         <div>
           <Textarea
             label="Description (optional)"
@@ -127,7 +125,6 @@ export default function NewVideoPage() {
           />
         </div>
 
-        {/* Bunny Video ID */}
         <div>
           <Input
             label="Bunny.net Video ID or Embed URL *"
@@ -143,7 +140,6 @@ export default function NewVideoPage() {
           </p>
         </div>
 
-        {/* Thumbnail */}
         <div>
           <label className="block text-sm font-medium text-charcoal mb-2">
             Thumbnail Image (optional)
@@ -188,7 +184,6 @@ export default function NewVideoPage() {
           )}
         </div>
 
-        {/* Actions */}
         <div className="flex items-center gap-4 pt-6 border-t border-gray-200">
           <Button
             type="button"

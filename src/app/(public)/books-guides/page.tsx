@@ -28,7 +28,6 @@ export const metadata: Metadata = {
 export default function BooksGuidesPage() {
   return (
     <div>
-      {/* Hero Section */}
       <section className="relative bg-navy text-white overflow-hidden">
         <div className="absolute inset-0 opacity-10">
           <div className="absolute inset-0 bg-gradient-to-br from-gold/20 to-transparent"></div>
@@ -46,7 +45,6 @@ export default function BooksGuidesPage() {
         </div>
       </section>
 
-      {/* Guides */}
       <section className="section-padding bg-cream">
         <div className="container-custom">
           {guides.length === 0 ? (
@@ -112,7 +110,6 @@ export default function BooksGuidesPage() {
         </div>
       </section>
 
-      {/* CTA Section */}
       <section className="section-padding bg-navy text-white">
         <div className="container-custom text-center">
           <h2 className="font-heading text-3xl md:text-4xl font-bold mb-4">

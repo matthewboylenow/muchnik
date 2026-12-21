@@ -18,7 +18,6 @@ export function AccessibilityWidget() {
   });
 
   useEffect(() => {
-    // Load saved settings
     const saved = localStorage.getItem('accessibility-settings');
     if (saved) {
       setSettings(JSON.parse(saved));
@@ -26,22 +25,17 @@ export function AccessibilityWidget() {
   }, []);
 
   useEffect(() => {
-    // Apply settings
     const html = document.documentElement;
 
-    // Font size
     html.classList.remove('text-large', 'text-x-large');
     if (settings.fontSize !== 'normal') {
       html.classList.add(`text-${settings.fontSize}`);
     }
 
-    // Contrast
     html.classList.toggle('high-contrast', settings.contrast === 'high');
 
-    // Reduced motion
     html.classList.toggle('reduce-motion', settings.reducedMotion);
 
-    // Save settings
     localStorage.setItem('accessibility-settings', JSON.stringify(settings));
   }, [settings]);
 
@@ -81,7 +75,6 @@ export function AccessibilityWidget() {
               Accessibility Options
             </h3>
 
-            {/* Font Size */}
             <div className="mb-4">
               <label className="block text-sm font-medium text-charcoal mb-2">
                 Text Size
@@ -103,7 +96,6 @@ export function AccessibilityWidget() {
               </div>
             </div>
 
-            {/* Contrast */}
             <div className="mb-4">
               <label className="block text-sm font-medium text-charcoal mb-2">
                 Contrast
@@ -125,7 +117,6 @@ export function AccessibilityWidget() {
               </button>
             </div>
 
-            {/* Reduced Motion */}
             <div>
               <label className="flex items-center gap-2 cursor-pointer">
                 <input
@@ -140,7 +131,6 @@ export function AccessibilityWidget() {
               </label>
             </div>
 
-            {/* Reset */}
             <button
               onClick={() =>
                 setSettings({

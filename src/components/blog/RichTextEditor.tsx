@@ -56,7 +56,6 @@ export function RichTextEditor({
 
   return (
     <div className="border border-gray-300 rounded-lg overflow-hidden bg-white">
-      {/* Toolbar */}
       <div className="bg-gray-50 border-b border-gray-300 p-2 flex flex-wrap gap-1">
         <button
           type="button"
@@ -96,7 +95,6 @@ export function RichTextEditor({
         </button>
 
         <div className="w-px h-8 bg-gray-300 mx-1" />
-
         <button
           type="button"
           onClick={() => editor.chain().focus().toggleHeading({ level: 2 }).run()}
@@ -123,7 +121,6 @@ export function RichTextEditor({
         </button>
 
         <div className="w-px h-8 bg-gray-300 mx-1" />
-
         <button
           type="button"
           onClick={() => editor.chain().focus().toggleBulletList().run()}
@@ -162,7 +159,6 @@ export function RichTextEditor({
         </button>
 
         <div className="w-px h-8 bg-gray-300 mx-1" />
-
         <button
           type="button"
           onClick={addLink}
@@ -185,7 +181,6 @@ export function RichTextEditor({
         </button>
 
         <div className="w-px h-8 bg-gray-300 mx-1" />
-
         <button
           type="button"
           onClick={() => editor.chain().focus().undo().run()}
@@ -206,7 +201,6 @@ export function RichTextEditor({
         </button>
       </div>
 
-      {/* Editor Content */}
       <EditorContent
         editor={editor}
         className="prose prose-lg max-w-none p-6 min-h-[400px] focus:outline-none"

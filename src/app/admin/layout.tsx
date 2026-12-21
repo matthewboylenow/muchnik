@@ -12,15 +12,12 @@ export default async function AdminLayout({
   const headersList = await headers();
   const pathname = headersList.get('x-pathname') || '';
 
-  // Allow login page without auth check
   const isLoginPage = pathname === '/admin/login';
 
   if (!session && !isLoginPage) {
-    // For non-login pages, redirect to login
     redirect('/admin/login');
   }
 
-  // If on login page, render without layout
   if (isLoginPage) {
     return <>{children}</>;
   }
@@ -28,7 +25,6 @@ export default async function AdminLayout({
   return (
     <div className="min-h-screen bg-gray-100">
       <div className="flex">
-        {/* Sidebar */}
         <aside className="w-64 min-h-screen bg-navy text-white p-6">
           <h2 className="font-heading text-2xl font-bold mb-8">Admin Panel</h2>
 
@@ -102,7 +98,6 @@ export default async function AdminLayout({
           </div>
         </aside>
 
-        {/* Main Content */}
         <main className="flex-1 p-8">{children}</main>
       </div>
     </div>

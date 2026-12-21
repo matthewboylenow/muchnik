@@ -4,7 +4,6 @@ import { videos } from '@/lib/db/schema';
 import { getSession } from '@/lib/auth';
 import { desc, eq } from 'drizzle-orm';
 
-// GET /api/videos - List all videos (with optional published filter for public view)
 export async function GET(request: Request) {
   try {
     const { searchParams } = new URL(request.url);
@@ -35,10 +34,8 @@ export async function GET(request: Request) {
   }
 }
 
-// POST /api/videos - Create new video
 export async function POST(request: Request) {
   try {
-    // Check auth
     const session = await getSession();
     if (!session) {
       return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
@@ -47,7 +44,6 @@ export async function POST(request: Request) {
     const body = await request.json();
     const { title, description, bunnyVideoId, thumbnailUrl, published } = body;
 
-    // Create video
     const [newVideo] = await db
       .insert(videos)
       .values({

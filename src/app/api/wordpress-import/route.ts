@@ -40,7 +40,6 @@ export async function POST(request: Request) {
         return postType === 'post' || postType === 'page';
       })
       .map((item: Record<string, unknown>) => {
-        // Extract categories/tags
         const categories: string[] = [];
         const tags: string[] = [];
         const cats = item.category;
@@ -55,7 +54,6 @@ export async function POST(request: Request) {
           }
         }
 
-        // Extract featured image from wp:postmeta
         let featuredImageUrl = '';
         const postMeta = item['wp:postmeta'];
         if (postMeta) {
@@ -65,7 +63,6 @@ export async function POST(request: Request) {
           );
           if (thumbIdMeta) {
             const thumbId = String(thumbIdMeta['wp:meta_value']);
-            // Find the attachment item with this ID
             const attachment = items.find(
               (i: Record<string, unknown>) =>
                 String(i['wp:post_id']) === thumbId && i['wp:post_type'] === 'attachment'
@@ -76,7 +73,6 @@ export async function POST(request: Request) {
           }
         }
 
-        // Extract excerpt
         const excerpt = item['excerpt:encoded']
           ? String(item['excerpt:encoded']).replace(/<[^>]+>/g, '').trim()
           : '';
